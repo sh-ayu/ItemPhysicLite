@@ -6,7 +6,7 @@ version = "1.0.0"
 name = "ItemPhysicLite"
 description = "Makes dropped items tumble naturally in mid-air and rest flat on the ground, inspired by CreativeMD's ItemPhysic Lite."
 tags = ["visual", "utility"]
-logo = "https://avatars.githubusercontent.com/u/174009190"
+logo = "https://raw.githubusercontent.com/sh-ayu/ItemPhysicLite/main/assets/icon.png"
 
 [[variants.""]]
 side = "client"
