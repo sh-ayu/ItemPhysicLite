@@ -2,6 +2,12 @@
 
 All notable changes to **ItemPhysicLite (LeviLamina Client)** are documented in this file.
 
+## [1.0.1] - 2026-11-27
+
+### Changed
+
+- Add a mod icon (`assets/icon.png`) and use it as the package logo on LeviMC Mods instead of the author's avatar. No code changes.
+
 ## [1.0.0] - 2026-11-27
 
 Initial release for **Minecraft: Bedrock Edition 1.26.60.5 / LeviLamina Client 26.60.x**.

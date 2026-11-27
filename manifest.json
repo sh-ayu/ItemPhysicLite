@@ -1,7 +1,7 @@
 {
   "name": "ItemPhysicLite",
   "entry": "ItemPhysicLite.dll",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "type": "native",
   "platform": "client",
   "description": "Makes dropped items tumble naturally in mid-air and rest flat on the ground, inspired by CreativeMD's ItemPhysic Lite."
