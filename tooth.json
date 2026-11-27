@@ -6,6 +6,7 @@
   "info": {
     "name": "ItemPhysicLite",
     "description": "Makes dropped items tumble naturally in mid-air and rest flat on the ground, inspired by CreativeMD's ItemPhysic Lite.",
+    "avatar_url": "https://raw.githubusercontent.com/sh-ayu/ItemPhysicLite/main/assets/icon.png",
     "tags": [
       "platform:levilamina",
       "type:mod"
